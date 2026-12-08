@@ -1,0 +1,58 @@
+/* Teal theme. Change the colours here to re-theme the whole site. */
+:root {
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent-soft: #ccfbf1;
+  --heading: #134e4a;
+  --text: #0f172a;
+  --body: #334155;
+  --muted: #475569;
+  --faint: #64748b;
+  --tint: #e6f4f1;
+  --tag-text: #115e59;
+  --panel: #f1f5f9;
+  --band: #f8fafc;
+  --line: #e5e7eb;
+  --border: #cbd5e1;
+  --bg: #ffffff;
+  --code-bg: #11141b;
+  --radius: 20px;
+  --font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 var(--font); overflow-x: clip; }
+a { color: var(--accent); }
+a:hover { color: var(--accent-hover); }
+h1, h2, h3 { margin: 0; color: var(--heading); }
+p { margin: 0; }
+ul { margin: 0; }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding-inline: max(5vw, 16px); }
+.section { padding-block: clamp(56px, 7vw, 96px); }
+.section-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px; }
+.section-head h2 { font-size: 36px; line-height: 1.1; font-weight: 800; }
+.section-head p { color: var(--muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px; border-radius: 999px; font-weight: 600; text-decoration: none; transition: background 0.15s, color 0.15s; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); color: #fff; }
+.btn-ghost { border: 1px solid var(--border); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.btn-light { background: #fff; color: var(--heading); }
+.btn-outline-light { border: 1px solid #fff; color: #fff; }
+.btn-outline-light:hover { background: rgba(255,255,255,0.1); color: #fff; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.tag { font-size: 13px; padding: 5px 10px; background: var(--tint); color: var(--tag-text); border-radius: 6px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-block: 22px; font-size: 14px; color: var(--faint); }
+
+@keyframes pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
